@@ -277,7 +277,7 @@ lazy val `joda-time` = { project in file("modules/joda-time") }
   .settings(
     commonSettings,
     name                              := "scala-jsonschema-joda-time",
-    libraryDependencies += "joda-time" % "joda-time" % "2.15.1"
+    libraryDependencies += "joda-time" % "joda-time" % "2.15.2"
   )
 
 lazy val `cats` = crossModule(crossProject(JSPlatform, JVMPlatform))
