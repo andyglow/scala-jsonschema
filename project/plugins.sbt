@@ -3,7 +3,7 @@ addSbtPlugin("com.github.sbt" % "sbt-release"   % "1.6.0")
 addSbtPlugin("com.github.sbt" % "sbt-pgp"       % "2.4.0")
 
 // github actions
-addSbtPlugin("com.github.sbt" % "sbt-github-actions" % "0.32.2")
+addSbtPlugin("com.github.sbt" % "sbt-github-actions" % "0.33.0")
 
 // Scala.js. 1.23.0 is the floor anyway: scaladoc-ast/-parser _sjs1 (compile deps of core on Scala 3 and of macros on Scala 2)
 // are built with it, and consumers' linkers must be at least as new as the IR in the jars they link
